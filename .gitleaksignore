@@ -1,0 +1,4 @@
+# Findings the key scan may skip, each with the reason. Add a new one only with a reason.
+
+# generic-api-key: Example command in the README, not a real key.
+6a26e33d17d94a0194105a66d5c5d125efe2f195:README.md:generic-api-key:132
